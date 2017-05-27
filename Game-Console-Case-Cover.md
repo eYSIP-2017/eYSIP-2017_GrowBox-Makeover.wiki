@@ -37,6 +37,6 @@ To understand the basic design using Fusion 360
 Reference- Autodesk Fusion 360 Website (https://www.autodesk.com/products/fusion-360/features#design)
 
 Work Done -
-Understanding relation in solidworks and Fusion 360
-Installation of Fusion 360
-Practice of Fusion 360
+- Understanding relation in solidworks and Fusion 360
+- Installation of Fusion 360
+- Practice of Fusion 360
